@@ -1,12 +1,17 @@
 *{
-    margin-left: 5px;
+    margin-left: 7px;
     font-family: sans-serif;
+}
+body{
+    width: 100%;
+    height: 100%;
 }
 .nav{
     background-color:  #f3f3f3;
     display: flex;
     border-radius: 10px;
     margin-top: 20px;
+    /* position: fixed; */
 }
 .nav ul{
     line-height: 30px;
@@ -54,7 +59,7 @@ h2{
     border-radius: 10px;
     height: 500px ;
     margin-top: 20px;
-    
+
 }
 .Embrace{
     margin-left: 40px;
@@ -513,6 +518,13 @@ i{
     width: 30px;
     color: red;
  }
- .tele{
-    /* margin-right: 10px; */
+ .f{
+    display: flex;
+    margin: 0;
+    padding: 0;
  }
+hr{
+    width: 30px;
+    height: 0;
+    color: b;
+}
